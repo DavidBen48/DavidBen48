@@ -16,7 +16,7 @@
 ```yaml
 nome: David Ben
 cargo_atual: Analista de TI (N1) @ OTG Open Technologies Group
-graduacao: Segurança Cibernética @ IPOG (2º/5º período)
+bacharel: Engenharia da Computação @ Celso Lisboa (2º/10º período)
 foco_tecnico:
   - Infraestrutura Crítica & Datacenter (Servidores, Storages, Blades)
   - Redes, Hardening Linux & Segurança Cibernética
